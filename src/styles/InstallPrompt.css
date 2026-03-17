@@ -1,0 +1,145 @@
+.install-prompt {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border-top: 2px solid #8b5cf6;
+  padding: 16px;
+  z-index: 1000;
+  animation: slideUp 0.3s ease-out;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.install-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.install-icon {
+  font-size: 40px;
+  flex-shrink: 0;
+}
+
+.install-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.install-text h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #f3f4f6;
+}
+
+.install-text p {
+  margin: 0;
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.install-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.install-btn-install,
+.install-btn-dismiss {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.install-btn-install {
+  background-color: #8b5cf6;
+  color: #ffffff;
+}
+
+.install-btn-install:active {
+  background-color: #7c3aed;
+  transform: scale(0.98);
+}
+
+.install-btn-dismiss {
+  background-color: #374151;
+  color: #d1d5db;
+}
+
+.install-btn-dismiss:active {
+  background-color: #4b5563;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .install-prompt {
+    padding: 12px;
+  }
+
+  .install-content {
+    gap: 12px;
+  }
+
+  .install-icon {
+    font-size: 32px;
+  }
+
+  .install-text h3 {
+    font-size: 14px;
+  }
+
+  .install-text p {
+    font-size: 12px;
+  }
+
+  .install-btn-install,
+  .install-btn-dismiss {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .install-prompt {
+    padding: 12px;
+  }
+
+  .install-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .install-icon {
+    font-size: 36px;
+  }
+
+  .install-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .install-btn-install,
+  .install-btn-dismiss {
+    width: 100%;
+    padding: 12px;
+  }
+}

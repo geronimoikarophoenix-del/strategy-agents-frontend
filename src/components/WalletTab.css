@@ -1,0 +1,267 @@
+.wallet-container {
+  padding: 20px;
+  background-color: #0f172a;
+  min-height: 100vh;
+}
+
+.wallet-card {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.wallet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #374151;
+}
+
+.wallet-header h2 {
+  font-size: 24px;
+  color: #f3f4f6;
+  margin: 0;
+}
+
+.verified {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #1f2937;
+  color: #d1d5db;
+}
+
+.verified.yes {
+  color: #10b981;
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.balance-display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.balance-item {
+  background-color: #1f2937;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+}
+
+.balance-item label {
+  display: block;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #8b5cf6;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.amount.usd {
+  color: #10b981;
+}
+
+.amount.price {
+  color: #3b82f6;
+}
+
+.unit {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.wallet-info {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #374151;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row code {
+  background-color: #111827;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #8b5cf6;
+  word-break: break-all;
+}
+
+.refresh-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 24px;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background-color: #7c3aed;
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.trading-limits {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.trading-limits h3 {
+  font-size: 14px;
+  color: #f3f4f6;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.limit-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #d1d5db;
+  border-bottom: 1px solid #374151;
+}
+
+.limit-item:last-child {
+  border-bottom: none;
+}
+
+.limit-item .value {
+  color: #8b5cf6;
+  font-weight: 600;
+}
+
+.connection-status {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.connection-status h3 {
+  font-size: 14px;
+  color: #f3f4f6;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #6b7280;
+}
+
+.status-dot.active {
+  background-color: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.5);
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 16px;
+  color: #9ca3af;
+}
+
+.error {
+  color: #ef4444;
+}
+
+.retry-btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.retry-btn:hover {
+  background-color: #7c3aed;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .wallet-container {
+    padding: 12px;
+  }
+
+  .wallet-card {
+    padding: 16px;
+  }
+
+  .balance-display {
+    grid-template-columns: 1fr;
+  }
+
+  .amount {
+    font-size: 20px;
+  }
+
+  .wallet-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

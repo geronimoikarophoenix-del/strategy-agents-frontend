@@ -1,0 +1,202 @@
+.performance-tab {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.performance-tab h2 {
+  margin: 0 0 2rem 0;
+  font-size: 1.5em;
+  color: var(--primary);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.metric-card.highlight {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border-color: var(--primary);
+}
+
+.metric-card .label {
+  display: block;
+  color: #9ca3af;
+  font-size: 0.8em;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.metric-card .value {
+  display: block;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.metric-card .value.positive {
+  color: var(--success);
+}
+
+.metric-card .value.negative {
+  color: var(--danger);
+}
+
+.charts-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.chart-card {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.chart-card h3 {
+  margin: 0 0 1rem 0;
+  color: #f3f4f6;
+}
+
+.simple-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  height: 150px;
+  padding-bottom: 1rem;
+}
+
+.chart-bar-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.chart-bar {
+  width: 100%;
+  background: linear-gradient(to top, var(--primary), #8b5cf6);
+  border-radius: 4px 4px 0 0;
+  min-height: 5px;
+  transition: all 0.2s;
+}
+
+.chart-bar:hover {
+  opacity: 0.8;
+}
+
+.chart-bar.positive {
+  background: linear-gradient(to top, var(--success), #10b981);
+}
+
+.chart-bar.negative {
+  background: linear-gradient(to top, var(--danger), #ef4444);
+}
+
+.chart-label {
+  font-size: 0.8em;
+  color: #9ca3af;
+}
+
+.stats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background-color: #1f2937;
+  border-radius: 4px;
+  color: #d1d5db;
+}
+
+.stat-row .positive {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.stat-row .negative {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.agent-performance {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+.agent-performance h3 {
+  margin: 0 0 1rem 0;
+  color: #f3f4f6;
+}
+
+.agent-performance table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.agent-performance th {
+  background-color: #0f172a;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #d1d5db;
+  border-bottom: 2px solid #374151;
+}
+
+.agent-performance td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #374151;
+  color: #e5e7eb;
+}
+
+.agent-performance tr:hover {
+  background-color: #1f2937;
+}
+
+.agent-name {
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.agent-performance .positive {
+  color: var(--success);
+}
+
+.agent-performance .negative {
+  color: var(--danger);
+}
+
+@media (max-width: 768px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .charts-section {
+    grid-template-columns: 1fr;
+  }
+
+  .simple-chart {
+    height: 120px;
+  }
+}
